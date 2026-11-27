@@ -1,0 +1,268 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.navbar h2 {
+    color: #0f172a;
+    font-size: 25px;
+}
+
+.navbar h2 span {
+    color: #2563eb;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: bold;
+}
+
+.navbar ul li a:hover {
+    color: #2563eb;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background: linear-gradient(120deg, #eff6ff, #ffffff);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tagline {
+    color: #2563eb;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #2563eb;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.about, .services, .contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.about h2, .services h2, .contact h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.about p, .contact p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.services {
+    background: #f8fafc;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.service-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.contact .btn {
+    margin-top: 25px;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+pricing {
+    padding: 80px 8%;
+    text-align: center;
+    background: #eff6ff;
+}
+
+.pricing > p {
+    color: #64748b;
+    margin-top: 15px;
+}
+.projects {
+    padding: 80px 8%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.projects > p {
+    color: #64748b;
+    margin-top: 15px;
+}
+
+.projects .service-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+.process {
+    padding: 80px 8%;
+    text-align: center;
+    background: #f8fafc;
+}
+
+.process > p {
+    color: #64748b;
+    margin-top: 15px;
+}
+
+.process .service-card {
+    border-bottom: 4px solid #2563eb;
+    transition: transform 0.3s ease;
+}
+
+.process .service-card:hover {
+    transform: translateY(-8px);
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 60px 6%;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-content > p {
+        font-size: 16px;
+    }
+
+    .about, .services, .pricing,
+    .projects, .process, .contact {
+        padding: 55px 6%;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
