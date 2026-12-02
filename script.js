@@ -15,3 +15,28 @@ document.querySelectorAll('nav a').forEach(function(link) {
 window.addEventListener('load', function() {
     console.log("NextGen website loaded successfully!");
 });
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value.trim();
+
+    const whatsappNumber = "919703149506";
+
+    const whatsappMessage =
+        `Hello NextGen Digital Solutions!
+
+Name: ${name}
+Customer WhatsApp: ${phone}
+Service: ${service}
+Project Details: ${message}`;
+
+    const whatsappURL =
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(whatsappURL, "_blank");
+});
